@@ -1,0 +1,14 @@
+{
+  "default": {
+    "allowed_schemas": [],
+    "allowed_tables": []
+  },
+  "analyst": {
+    "allowed_schemas": ["public"],
+    "allowed_tables": ["sales", "customers", "orders"]
+  },
+  "finance_admin": {
+    "allowed_schemas": ["public", "finance"],
+    "allowed_tables": ["sales", "customers", "orders", "payroll", "invoices"]
+  }
+}

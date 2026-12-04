@@ -1,0 +1,10 @@
+{
+  "churned customer": {
+    "definition": "A customer with no orders in the last 90 days, as defined by the retention team.",
+    "maps_to": "customers.last_order_date"
+  },
+  "active revenue": {
+    "definition": "Revenue from orders with status = 'completed', excluding refunds and cancellations.",
+    "maps_to": "sales.revenue, sales.status"
+  }
+}

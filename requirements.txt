@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-multipart
+langgraph
+langgraph-checkpoint-sqlite
+anthropic
+groq
+google-genai
+sqlglot
+langfuse<4.0.0
+
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+
+# Phase 3+
+pinecone
+voyageai
+
+# Phase 4+
+duckdb
